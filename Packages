@@ -1,0 +1,14 @@
+Package: librobmath
+Version: 1.0
+Architecture: amd64
+Maintainer: Super GD <supergd565@gmail.com>
+Depends: libc6
+Filename: ./librobmath-dev_1.0_amd64.deb
+Size: 2728
+MD5sum: c1b89dea9471d4a712c87f19f9b0ae20
+SHA1: 9e46f8acc337da54c1964743d39c99e5b3738ea2
+SHA256: 0e319b90e6f63dcac8a461c4937785e945b7dd6f6cf0dd9d3dadf3c5c36650b2
+Section: libdevel
+Priority: optional
+Description: Una libreria para matematicas
+
